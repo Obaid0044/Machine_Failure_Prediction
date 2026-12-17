@@ -82,10 +82,5 @@ The objective is to understand how Machine Learning can be used for predictive m
 ## Author
 Independent Machine Learning Project
 
-## Application Screenshots
-
-### Streamlit Application
-![App Interface](screenshots/app_interface.png)
-
-### Machine Failure Prediction Result
-![Failure Prediction](screenshots/failure_prediction.png)
+![App Interface](app_interface.png)
+![Failure Prediction](failure_prediction.png)
