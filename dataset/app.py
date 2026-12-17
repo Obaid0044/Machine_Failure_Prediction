@@ -1,6 +1,7 @@
 import streamlit as st
 import pandas as pd
 import joblib
+from pathlib import Path
 
 # Page configuration
 st.set_page_config(
@@ -10,8 +11,10 @@ st.set_page_config(
 )
 
 # Load trained model
-model = joblib.load("machine_failure_model.pkl")
-feature_columns = joblib.load("feature_columns.pkl")
+BASE_DIR = Path(__file__).resolve().parent.parent
+
+model = joblib.load(BASE_DIR / "machine_failure_model.pkl")
+feature_columns = joblib.load(BASE_DIR / "feature_columns.pkl")
 
 # Application heading
 st.title("⚙️ Machine Failure Prediction")
