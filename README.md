@@ -89,3 +89,29 @@ Independent Machine Learning Project
 
 ![App Interface](app_interface.png)
 ![Failure Prediction](failure_prediction.png)
+## Jupyter Notebook Analysis
+
+The project also includes a Jupyter Notebook containing the complete machine learning workflow.
+
+The notebook covers:
+- Dataset loading and exploration
+- Data preprocessing and feature encoding
+- Training and testing data splitting
+- Decision Tree Classifier training
+- Model prediction and evaluation
+- Confusion matrix visualization
+- Feature importance analysis
+- ROC-AUC evaluation and ROC curve
+
+## Model Evaluation
+
+- Model: Decision Tree Classifier
+- Maximum Tree Depth: 6
+- Training Data: 80%
+- Testing Data: 20%
+- Accuracy: 93.65%
+- ROC-AUC Score: 0.8761
+
+## Project Notebook
+
+File: `Machine_Failure_Prediction.ipynb`
