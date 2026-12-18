@@ -1,3 +1,8 @@
+## Live Application
+
+Try the deployed Machine Failure Prediction app here:
+
+[Open Machine Failure Prediction App](https://machine-failure-prediction-obaid.streamlit.app/)
 # Machine Failure Prediction Using Decision Tree Classifier
 
 ## Project Overview
